@@ -1,0 +1,8 @@
+{
+  "elevenlabs": "YOUR_ELEVENLABS_API_KEY",
+  "shotstack": {
+    "production": "YOUR_SHOTSTACK_PRODUCTION_KEY",
+    "sandbox": "YOUR_SHOTSTACK_SANDBOX_KEY"
+  },
+  "google_ai_studio": "YOUR_GOOGLE_AI_STUDIO_API_KEY"
+}
